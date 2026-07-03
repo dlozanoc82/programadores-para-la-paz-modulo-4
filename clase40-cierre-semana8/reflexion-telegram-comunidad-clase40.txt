@@ -1,0 +1,45 @@
+REFLEXIÓN TÉCNICA INICIAL SOBRE TELEGRAM COMO CANAL COMUNITARIO
+Clase 40 - Semana 8
+
+Nombre: Daniel Lozano
+Fecha: 02/07/2026
+
+1. ¿Cómo podría servir Telegram a una comunidad digital?
+Respuesta:
+Telegram puede convertirse en un canal de comunicación rápido y automatizado para una comunidad digital. Permite enviar avisos, responder preguntas frecuentes mediante bots, compartir recursos, difundir información importante y mantener informados a los miembros sin necesidad de que un administrador esté disponible todo el tiempo.
+
+2. ¿Qué mensajes o alertas sería útil enviar por Telegram?
+Respuesta:
+Sería útil enviar recordatorios de reuniones, anuncios importantes, notificaciones sobre nuevos contenidos, alertas cuando un servicio presente fallas, confirmaciones de registros, recordatorios de actividades y avisos sobre actualizaciones o mantenimientos programados.
+
+3. ¿Qué reportes no sensibles podrían automatizarse?
+Respuesta:
+Podrían automatizarse reportes como el estado de un servidor, disponibilidad de servicios, cantidad de usuarios conectados, estadísticas generales de uso, resultados de tareas programadas, copias de seguridad realizadas y notificaciones sobre la finalización de procesos automáticos.
+
+4. ¿Qué información no debería enviarse por Telegram sin protocolo?
+Respuesta:
+No deberían enviarse contraseñas, tokens de autenticación, claves API, credenciales de bases de datos, datos personales, información financiera, documentos confidenciales, archivos privados ni cualquier información cuya divulgación pueda afectar la seguridad o la privacidad de las personas.
+
+5. ¿Qué tareas conviene dejar en Node.js?
+Respuesta:
+Conviene utilizar Node.js para desarrollar la lógica principal de la aplicación, validar datos, conectarse con bases de datos, consumir APIs, controlar el funcionamiento del bot, gestionar autenticación y ejecutar procesos que requieren programación personalizada.
+
+6. ¿Qué tareas conviene automatizar con n8n?
+Respuesta:
+n8n es adecuado para automatizar flujos de trabajo como el envío de notificaciones, integración entre diferentes servicios, programación de tareas periódicas, procesamiento de formularios, sincronización de datos y ejecución de acciones automáticas sin necesidad de escribir demasiado código.
+
+7. ¿Qué credenciales deben protegerse?
+Respuesta:
+Deben protegerse los tokens del bot de Telegram, claves API, contraseñas, variables de entorno, credenciales de bases de datos, llaves SSH, certificados digitales y cualquier otra información que permita acceder a sistemas o servicios.
+
+8. ¿Por qué el token del bot no debe estar en GitHub?
+Respuesta:
+Porque el token funciona como una credencial de acceso al bot. Si se publica en un repositorio, cualquier persona podría utilizarlo para controlar el bot, enviar mensajes en su nombre, acceder a información o realizar acciones no autorizadas.
+
+9. ¿Qué medidas de seguridad deben aplicarse antes de una integración real?
+Respuesta:
+Es necesario almacenar las credenciales en archivos `.env`, incluir dichos archivos en `.gitignore`, restringir los permisos de acceso, validar las entradas recibidas por el bot, utilizar conexiones seguras, registrar eventos mediante logs, mantener las dependencias actualizadas y realizar pruebas antes de poner el sistema en producción.
+
+10. ¿Qué pregunta técnica me queda para la siguiente semana?
+Respuesta:
+¿Cómo integrar un bot de Telegram con Node.js y n8n para automatizar tareas de manera segura, utilizando variables de entorno, control de permisos y buenas prácticas de seguridad durante todo el proceso?

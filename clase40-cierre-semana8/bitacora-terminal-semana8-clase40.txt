@@ -1,0 +1,62 @@
+BITÁCORA DE PRÁCTICA DE TERMINAL - SEMANA 8
+Clase 40 - Consolidación de evidencia
+
+Nombre: Daniel Lozano
+Fecha: 02/07/2026
+Entorno usado: GitHub Codespaces (Debian Linux)
+
+1. ¿Qué aprendí sobre el sistema operativo como base de una plataforma?
+Respuesta:
+Aprendí que el sistema operativo es la base sobre la que funcionan todas las aplicaciones y servicios de una plataforma. Se encarga de administrar el hardware, la memoria, el almacenamiento, los procesos y la comunicación entre los programas, permitiendo que el sistema opere de manera estable y segura.
+
+2. ¿Qué comandos de terminal usé durante la semana?
+Respuesta:
+Durante la semana utilicé comandos como `whoami`, `hostname`, `date`, `pwd`, `ls`, `ls -la`, `mkdir`, `cd`, `touch`, `cat`, `cp`, `mv`, `chmod`, `df -h`, `free -h`, `uname -a`, `history`, `ip a`, `ps`, `ps aux`, `top`, `git status`, `git add`, `git commit` y `node` para ejecutar aplicaciones desarrolladas en JavaScript.
+
+3. ¿Qué aprendí sobre usuarios, grupos y permisos?
+Respuesta:
+Aprendí que Linux administra el acceso a los archivos mediante usuarios, grupos y permisos. Cada archivo tiene un propietario y un grupo asociado, y los permisos determinan quién puede leer, escribir o ejecutar un archivo, ayudando a proteger la información del sistema.
+
+4. ¿Qué significa mínimo privilegio?
+Respuesta:
+El principio de mínimo privilegio consiste en otorgar únicamente los permisos indispensables para realizar una tarea. Esto reduce los riesgos de seguridad y evita modificaciones accidentales o accesos no autorizados.
+
+5. ¿Por qué un permiso como 777 puede ser riesgoso?
+Respuesta:
+Porque concede permisos completos de lectura, escritura y ejecución a todos los usuarios del sistema. Esto permite que cualquier persona pueda modificar o eliminar archivos, aumentando el riesgo de ataques, errores o pérdida de información.
+
+6. ¿Qué aprendí sobre procesos?
+Respuesta:
+Aprendí que un proceso es un programa en ejecución que utiliza recursos como memoria y procesador. El sistema operativo administra todos los procesos para que varias aplicaciones puedan ejecutarse al mismo tiempo sin interferir entre ellas.
+
+7. ¿Qué puede pasar si un proceso se detiene?
+Respuesta:
+Si un proceso se detiene inesperadamente, el servicio que presta deja de funcionar. Esto puede generar interrupciones, pérdida de información no guardada y afectar a los usuarios que dependen de la aplicación.
+
+8. ¿Qué aprendí sobre logs?
+Respuesta:
+Aprendí que los logs son registros de eventos generados por las aplicaciones y el sistema operativo. Permiten conocer qué ocurrió durante la ejecución de un programa y facilitan la identificación de errores o comportamientos inesperados.
+
+9. ¿Cómo ayudan los logs al diagnóstico?
+Respuesta:
+Los logs permiten reconstruir la secuencia de eventos que llevaron a un problema, mostrando mensajes informativos, advertencias y errores. Gracias a ellos es posible encontrar la causa de una falla y corregirla de manera más rápida.
+
+10. ¿Qué aprendí sobre Git y trazabilidad?
+Respuesta:
+Aprendí que Git permite registrar el historial de cambios realizados en un proyecto mediante commits. Esto facilita conocer quién realizó una modificación, cuándo se hizo y cuál fue su propósito, mejorando la organización y el trabajo colaborativo.
+
+11. ¿Qué aprendí sobre archivos .env y tokens?
+Respuesta:
+Aprendí que los archivos `.env` almacenan variables de entorno como contraseñas, claves API y tokens de autenticación. Estos archivos no deben compartirse ni subirse a repositorios públicos, por lo que deben incluirse en el archivo `.gitignore`.
+
+12. ¿Cómo puede servir Telegram a una comunidad digital?
+Respuesta:
+Telegram puede utilizarse para automatizar la comunicación mediante bots, enviar notificaciones, compartir información importante, responder consultas frecuentes y facilitar la interacción entre los miembros de una comunidad digital de forma rápida y organizada.
+
+13. ¿Qué cuidados debo tener antes de integrar Telegram con Node.js o n8n?
+Respuesta:
+Debo proteger el token del bot, utilizar variables de entorno para almacenar las credenciales, restringir los permisos de acceso, validar la información que recibe el bot, mantener actualizadas las dependencias y evitar compartir datos sensibles en mensajes o registros del sistema.
+
+14. ¿Qué fue lo más importante de la Semana 8?
+Respuesta:
+Lo más importante fue comprender que la administración de servidores no solo consiste en ejecutar comandos, sino también en aplicar buenas prácticas de seguridad, gestionar correctamente los permisos, proteger la información sensible, interpretar logs, utilizar Git para mantener la trazabilidad de los cambios y desarrollar aplicaciones de forma responsable utilizando herramientas como Node.js y Telegram.
