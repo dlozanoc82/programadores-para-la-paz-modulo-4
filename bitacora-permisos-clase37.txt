@@ -1,0 +1,41 @@
+BITÁCORA DE PERMISOS - CLASE 37
+
+Nombre: Daniel Lozano
+Fecha: 02/07/2026
+Entorno: GitHub Codespaces
+
+1. ¿Qué significa el permiso -rw-rw-r--?
+Respuesta:
+Este permiso indica que el propietario del archivo tiene permisos de lectura y escritura (rw-), el grupo también tiene permisos de lectura y escritura (rw-), mientras que los demás usuarios únicamente tienen permiso de lectura (r--). Nadie tiene permisos de ejecución sobre el archivo.
+
+2. ¿Qué significa chmod 777?
+Respuesta:
+El comando `chmod 777` asigna permisos completos de lectura, escritura y ejecución al propietario, al grupo y a cualquier otro usuario del sistema. En otras palabras, cualquier persona con acceso al sistema puede modificar, ejecutar o eliminar el archivo o directorio.
+
+3. ¿Por qué 777 es riesgoso?
+Respuesta:
+Porque elimina prácticamente todas las restricciones de acceso al archivo o carpeta. Esto facilita que otros usuarios puedan modificar información, borrar archivos, ejecutar código malicioso o alterar la configuración del sistema, aumentando considerablemente el riesgo de incidentes de seguridad.
+
+4. ¿Qué permisos son más adecuados para un archivo .env?
+Respuesta:
+Lo más recomendable es utilizar permisos restrictivos, como `600` o `640`, dependiendo de la necesidad. De esta forma únicamente el propietario, o en algunos casos el grupo autorizado, puede acceder al contenido del archivo, evitando que otros usuarios visualicen información confidencial.
+
+5. ¿Por qué un archivo .env no debe estar dentro de una carpeta pública?
+Respuesta:
+Porque el archivo `.env` suele almacenar información sensible como contraseñas, claves de acceso, tokens, credenciales de bases de datos y llaves de servicios externos. Si se encuentra en una carpeta pública o accesible desde un servidor web, cualquier persona podría obtener esa información y comprometer la seguridad de la aplicación.
+
+6. ¿Qué pasó cuando se simuló la exposición de config-expuesto.env?
+Respuesta:
+Durante la práctica se evidenció que cualquier usuario con acceso a la ubicación del archivo podía visualizar información confidencial almacenada en él. Esto demostró cómo una mala configuración de permisos o una ubicación incorrecta puede exponer credenciales y representar un riesgo importante para la seguridad de un sistema.
+
+7. ¿Cómo se corrigió el problema?
+Respuesta:
+El problema se solucionó restringiendo los permisos del archivo mediante el comando `chmod`, moviéndolo fuera del directorio público y asegurando que únicamente los usuarios autorizados pudieran acceder a su contenido. Además, se verificó que el archivo no fuera incluido en repositorios públicos.
+
+8. ¿Qué relación tiene esto con Telegram, Node.js o n8n?
+Respuesta:
+Aplicaciones desarrolladas con Node.js, bots de Telegram y plataformas de automatización como n8n utilizan archivos `.env` para almacenar variables de entorno, como tokens de acceso, claves API, contraseñas y configuraciones sensibles. Si estos archivos se exponen, un tercero podría controlar el bot, acceder a servicios externos o comprometer completamente la aplicación.
+
+9. ¿Qué aprendí sobre mínimo privilegio?
+Respuesta:
+Aprendí que el principio de mínimo privilegio consiste en otorgar únicamente los permisos estrictamente necesarios para que un usuario o aplicación pueda realizar su trabajo. Aplicar este principio reduce la superficie de ataque, disminuye el riesgo de errores y protege mejor la información sensible frente a accesos no autorizados.
