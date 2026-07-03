@@ -1,0 +1,53 @@
+BITÁCORA DE PROCESOS Y TELEGRAM - CLASE 38
+
+Nombre: Daniel Lozano
+Fecha: 02/07/2026
+Entorno: GitHub Codespaces
+
+1. ¿Qué es un proceso?
+Respuesta:
+Un proceso es una instancia de un programa que se encuentra en ejecución. Cuando una aplicación se inicia, el sistema operativo le asigna recursos como memoria, tiempo de procesador y otros elementos necesarios para que pueda funcionar correctamente.
+
+2. ¿Qué significa que un proceso esté corriendo?
+Respuesta:
+Significa que el programa se encuentra ejecutándose en ese momento y está utilizando recursos del sistema para realizar una tarea. Mientras el proceso esté activo, puede recibir instrucciones, procesar información y generar resultados.
+
+3. ¿Qué puede pasar si un proceso se detiene?
+Respuesta:
+Si un proceso se detiene inesperadamente, el servicio o la aplicación que representa deja de funcionar. Esto puede provocar interrupciones, pérdida de información no guardada, errores para los usuarios o que ciertas tareas automáticas dejen de ejecutarse.
+
+4. ¿Qué comandos usé para observar procesos?
+Respuesta:
+Durante la práctica se utilizaron comandos como `ps`, `ps aux` y `top` para visualizar los procesos que estaban ejecutándose, identificar su estado y observar el consumo de recursos del sistema en tiempo real.
+
+5. ¿Qué es un bot de Telegram?
+Respuesta:
+Un bot de Telegram es una cuenta automatizada que interactúa con los usuarios mediante mensajes y comandos. Puede responder consultas, enviar notificaciones, automatizar tareas y conectarse con aplicaciones desarrolladas en diferentes lenguajes de programación, como Node.js.
+
+6. ¿Qué es un token?
+Respuesta:
+Un token es una credencial única de autenticación que permite identificar y autorizar una aplicación para comunicarse con un servicio, como la API de Telegram. Funciona de manera similar a una contraseña para el bot.
+
+7. ¿Por qué el token no debe publicarse?
+Respuesta:
+Porque cualquier persona que obtenga el token puede controlar el bot, enviar mensajes, acceder a la información que maneja o utilizarlo con fines maliciosos. Por esta razón debe mantenerse siempre privado y protegido.
+
+8. ¿Dónde se guardó el token?
+Respuesta:
+El token se almacenó en un archivo `.env` como una variable de entorno, evitando escribirlo directamente dentro del código fuente del proyecto.
+
+9. ¿Por qué .env debe estar en .gitignore?
+Respuesta:
+Porque el archivo `.env` contiene información confidencial, como tokens, contraseñas y claves de acceso. Al incluirlo en `.gitignore` se evita que sea subido a GitHub u otros repositorios donde podría quedar expuesto públicamente.
+
+10. ¿Qué diferencia hay entre telegram-test.js y bot-observacion.js?
+Respuesta:
+El archivo `telegram-test.js` se utilizó para comprobar que la conexión con la API de Telegram funcionara correctamente mediante el envío de mensajes de prueba. En cambio, `bot-observacion.js` fue diseñado para ejecutar una tarea más específica, relacionada con el monitoreo, la observación o la automatización de eventos utilizando el bot.
+
+11. ¿Cómo puede servir Telegram a una comunidad digital?
+Respuesta:
+Telegram puede utilizarse para enviar alertas automáticas, compartir información importante, responder consultas frecuentes, distribuir contenido educativo, facilitar la comunicación entre los miembros de una comunidad y automatizar diferentes procesos mediante bots.
+
+12. ¿Qué información no debería enviarse por un bot sin protocolo?
+Respuesta:
+No deberían enviarse contraseñas, tokens, claves API, datos personales, documentos confidenciales, información financiera, credenciales de acceso, datos sensibles de usuarios ni cualquier información cuya divulgación pueda representar un riesgo para la privacidad o la seguridad.
