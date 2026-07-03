@@ -1,0 +1,60 @@
+BITÁCORA OPERATIVA - CLASE 39
+Logs, Git e IA responsable
+
+Nombre: Daniel Lozano
+Fecha: 02/07/2026
+Entorno: GitHub Codespaces
+
+1. ¿Qué es un log?
+Respuesta:
+Un log es un registro cronológico de eventos generados por un sistema, una aplicación o un servicio. Su función es documentar las acciones que ocurren durante la ejecución de un programa, permitiendo conocer qué sucedió, cuándo ocurrió y en qué parte del sistema se produjo un evento.
+
+2. ¿Por qué un log ayuda a diagnosticar?
+Respuesta:
+Porque permite reconstruir la secuencia de eventos que ocurrieron antes de un problema. Gracias a los logs es posible identificar errores, advertencias, fallos de configuración y comportamientos inesperados, facilitando el análisis y la solución de incidentes.
+
+3. ¿Qué diferencia hay entre INFO, WARN y ERROR?
+Respuesta:
+- INFO: Registra información sobre el funcionamiento normal de la aplicación y confirma que determinadas operaciones se ejecutaron correctamente.
+- WARN: Indica una situación que merece atención, aunque el programa continúa funcionando. Puede convertirse en un problema si no se corrige.
+- ERROR: Señala que ocurrió un fallo que impidió completar una operación o provocó un comportamiento inesperado en la aplicación.
+
+4. ¿Qué log observé en la práctica?
+Respuesta:
+Durante la práctica se observaron registros generados por una aplicación desarrollada en Node.js, donde se mostraban mensajes de inicio del programa, conexión con servicios, ejecución de operaciones y errores producidos durante las pruebas del bot de Telegram.
+
+5. ¿Qué significa el error observado?
+Respuesta:
+El error indicaba que la aplicación no pudo completar una operación debido a un problema de configuración o autenticación. A partir de la información registrada en el log fue posible identificar la causa y corregir la configuración correspondiente.
+
+6. ¿Qué información sensible no debo compartir en logs?
+Respuesta:
+No deben compartirse contraseñas, tokens de autenticación, claves API, variables de entorno, credenciales de bases de datos, direcciones IP privadas, información personal de usuarios, cookies de sesión ni cualquier otro dato que pueda comprometer la seguridad del sistema.
+
+7. ¿Qué comando de Git usé para revisar cambios?
+Respuesta:
+Se utilizó el comando `git status` para verificar el estado del repositorio, identificar archivos modificados, archivos nuevos y cambios pendientes antes de realizar el commit.
+
+8. ¿Qué mensaje de commit usé?
+Respuesta:
+`git commit -m "Agregar sistema de logs y mejoras de seguridad en el bot de Telegram"`
+
+9. ¿Qué consulta segura hice a IA?
+Respuesta:
+Realicé una consulta solicitando ayuda para interpretar un mensaje de error de Node.js y comprender qué significaba el log generado por la aplicación, compartiendo únicamente la información técnica necesaria para obtener una explicación.
+
+10. ¿Qué información oculté antes de consultar a IA?
+Respuesta:
+Antes de realizar la consulta eliminé los tokens de Telegram, variables del archivo `.env`, credenciales, claves API, nombres de usuarios, rutas sensibles y cualquier dato que pudiera comprometer la seguridad del proyecto.
+
+11. ¿Qué respondió la IA?
+Respuesta:
+La IA explicó el significado del mensaje de error, describió las posibles causas del problema y propuso varias alternativas para solucionarlo, incluyendo revisar la configuración, verificar las variables de entorno y validar la autenticación con el servicio utilizado.
+
+12. ¿Cómo validé la respuesta?
+Respuesta:
+La respuesta se validó comparando las recomendaciones con la documentación oficial, revisando la configuración del proyecto y ejecutando nuevamente la aplicación hasta comprobar que el error había sido corregido y el sistema funcionaba correctamente.
+
+13. ¿Qué aprendí sobre trazabilidad?
+Respuesta:
+Aprendí que la trazabilidad consiste en mantener un registro claro de los cambios, eventos y acciones realizadas durante el desarrollo de un proyecto. Utilizar logs adecuados, mensajes descriptivos en los commits de Git y documentar correctamente los cambios facilita el mantenimiento, la auditoría y la solución de problemas futuros.
